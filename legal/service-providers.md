@@ -9,7 +9,7 @@ article_type: policy
 <h1 class="page-header">Service Providers</h1>
 
 <p>
-    <strong>Last Updated: </strong>Nov 17, 2025
+    <strong>Last Updated: </strong>Nov 23, 2026
 </p>
 
 Hangfire OÜ uses services from the following service providers, to provide documentation hosting services. This document supplements our <a href="/legal/privacy-policy.html">Privacy Policy</a> and may be separately updated on a periodic basis. A service provider is a third party data processor who has or potentially will have access to or will process personal data.
@@ -62,19 +62,19 @@ Hangfire OÜ uses services from the following service providers, to provide docu
             <th>Plausible Analytics</th>
             <td>Privacy-focused cookieless web analytics for our websites.</td>
             <td>
-                <p>Connection information:</p>
-                <ul>
-                    <li>IP address</li>
-                    <li>User agent</li>
-                    <li>Country</li>
-                </ul>
+                Only <i>hash(daily_salt + website_domain + ip_address + user_agent)</i> is stored. The raw IP address and User-Agent are never stored in logs, databases or on disk.
             </td>
             <td>Europe</td>
         </tr>
         <tr>
             <th>Microsoft Azure</th>
             <td>Hosting for our websites, including <a href="https://www.hangfire.io">https://www.hangfire.io</a> and <a href="https://nuget.hangfire.io">https://nuget.hangfire.io</a> and CDN services.</td>
-            <td>Same as above</td>
+            <td>
+                <ul>
+                    <li>IP Address</li>
+                    <li>User-Agent</li>
+                </ul>
+            </td>
             <td>Globally</td>
         </tr>
         <tr>
@@ -83,8 +83,8 @@ Hangfire OÜ uses services from the following service providers, to provide docu
             <td>
                 <p>Newsletter subscriber information:</p>
                 <ul>
-                    <li>Full name</li>
                     <li>Email address</li>
+                    <li>Full name (optional)</li>
                 </ul>
             </td>
             <td>United&nbsp;States</td>
@@ -96,8 +96,8 @@ Hangfire OÜ uses services from the following service providers, to provide docu
                 <p>Profile information, for example:</p>
                 <ul>
                     <li>Username</li>
-                    <li>Full name</li>
                     <li>Email address</li>
+                    <li>Full name (optional)</li>
                 </ul>
             </td>
             <td>Europe</td>
@@ -160,6 +160,17 @@ Hangfire OÜ uses services from the following service providers, to provide docu
       </tr>
    </thead>
    <tbody>
+       <tr>
+           <td>Nov 23, 2026</td>
+           <td>
+               <ul>
+                   <li>Updated description for <i>Plausible Analytics</i> to highlight no personal data is processed there.</li>
+                   <li>Full name in <i>Campaign Monitor</i> marked as optional.</li>
+                   <li>Full name in <i>Discourse by CDCK</i> marked as optional.</li>
+                   <li>List data explicitly in <i>Microsoft Azure</i>.</li>
+               </ul>
+           </td>  
+       </tr>  
        <tr>
            <td>Nov 17, 2025</td>
            <td>
