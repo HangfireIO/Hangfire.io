@@ -70,6 +70,7 @@ Hangfire OÜ uses services from the following service providers, to provide docu
             <th>Microsoft Azure</th>
             <td>Hosting for our websites, including <a href="https://www.hangfire.io">https://www.hangfire.io</a> and <a href="https://nuget.hangfire.io">https://nuget.hangfire.io</a> and CDN services.</td>
             <td>
+                <p>HTTP request data:</p>
                 <ul>
                     <li>IP Address</li>
                     <li>User-Agent</li>
