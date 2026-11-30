@@ -119,7 +119,7 @@ redirect_from: /subscriptions/
                     </ul>
                     <h4 style="padding-left:12px;margin-top:20px;text-align:left;">Purchasing</h4>
                     <ul class="plan-items">
-                        <li>Credit Card / PayPal only</li>
+                        <li>Credit Card / PayPal</li>
                     </ul>
                     </div>
                     <div class="plan-price">
@@ -164,6 +164,7 @@ redirect_from: /subscriptions/
                     <h4 style="padding-left:12px;margin-top:20px;text-align:left;">Purchasing</h4>
                     <ul class="plan-items">
                         <li>Credit Card / PayPal</li>
+                        <li>Wire Transfer / ACH</li>
                         <li>Invoice / Purchase Order</li>
                     </ul>
                     </div>
